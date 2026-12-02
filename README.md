@@ -15,6 +15,7 @@ Add it once, then install and update the apps with `apt`. Setup instructions are
 | `pictorix` | [bespex/Pictorix](https://github.com/bespex/Pictorix) |
 | `tasqlet` | [bespex/Tasqlet](https://github.com/bespex/Tasqlet) |
 | `codedeck` | [bespex/CodeDeck](https://github.com/bespex/CodeDeck): the program, recommends Marq, Dirq, Jayq |
+| `filedeck` | [bespex/FileDeck](https://github.com/bespex/FileDeck) |
 | `qiew` | this repository ([`qiew/`](qiew/)): metapackage that recommends every Qiew viewer, with `qiew-setup` |
 | `be-spex-archive-keyring` | this repository: signing key and APT source |
 
