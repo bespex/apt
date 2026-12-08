@@ -7,6 +7,7 @@
   { "repo": "bespex/Qiew", "tagPrefix": "cusq-v", "path": "apps/cusq", "packages": ["cusq"] },
   { "repo": "bespex/Qiew", "tagPrefix": "dirq-v", "path": "apps/dirq", "packages": ["dirq"] },
   { "repo": "bespex/Qiew", "tagPrefix": "maiqe-v", "path": "apps/maiqe", "packages": ["maiqe"] },
+  { "repo": "bespex/Qiew", "tagPrefix": "shoqe-v", "path": "apps/shoqe", "packages": ["shoqe"] },
   { "repo": "bespex/Maillet",    "packages": ["maillet"] },
   { "repo": "bespex/HatRack",    "packages": ["hatrack"] },
   { "repo": "bespex/PocketTray", "packages": ["pockettray"] },
