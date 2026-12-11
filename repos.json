@@ -13,6 +13,7 @@
   { "repo": "bespex/PocketTray", "packages": ["pockettray"] },
   { "repo": "bespex/CodeDeck",   "packages": ["codedeck"] },
   { "repo": "bespex/FileDeck",   "packages": ["filedeck"] },
+  { "repo": "bespex/FamilyDeck", "packages": ["familydeck"] },
   { "repo": "bespex/Pictorix",   "packages": ["pictorix"] },
   { "repo": "bespex/Tasqlet",    "packages": ["tasqlet"] }
 ]
