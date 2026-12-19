@@ -14,6 +14,7 @@ Add it once, then install and update the apps with `apt`. Setup instructions are
 | `pockettray` | [bespex/PocketTray](https://github.com/bespex/PocketTray) |
 | `pictorix` | [bespex/Pictorix](https://github.com/bespex/Pictorix) |
 | `tasqlet` | [bespex/Tasqlet](https://github.com/bespex/Tasqlet) |
+| `daylet` | [bespex/Daylet](https://github.com/bespex/Daylet) (Preview Alpha) |
 | `codedeck` | [bespex/CodeDeck](https://github.com/bespex/CodeDeck): the program, recommends Marq, Dirq, Jayq |
 | `filedeck` | [bespex/FileDeck](https://github.com/bespex/FileDeck) |
 | `familydeck` | [bespex/FamilyDeck](https://github.com/bespex/FamilyDeck) |

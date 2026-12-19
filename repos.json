@@ -15,5 +15,6 @@
   { "repo": "bespex/FileDeck",   "packages": ["filedeck"] },
   { "repo": "bespex/FamilyDeck", "packages": ["familydeck"] },
   { "repo": "bespex/Pictorix",   "packages": ["pictorix"] },
-  { "repo": "bespex/Tasqlet",    "packages": ["tasqlet"] }
+  { "repo": "bespex/Tasqlet",    "packages": ["tasqlet"] },
+  { "repo": "bespex/Daylet",     "packages": ["daylet"] }
 ]
